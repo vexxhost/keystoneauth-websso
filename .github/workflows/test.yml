@@ -81,7 +81,7 @@ jobs:
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
 
       - name: Run "black"
-        uses: psf/black@6305bf1ae645ab7541be4f5028a86239316178eb # stable
+        uses: psf/black@d90b523343f036139c25bec90a5f3cc13945b33f # stable
 
   flake8:
     runs-on: ubuntu-latest
